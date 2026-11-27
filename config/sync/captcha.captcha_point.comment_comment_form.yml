@@ -1,0 +1,7 @@
+uuid: 36ac580a-5d8f-46e1-b520-4dcc3878fbbb
+langcode: en
+status: true
+dependencies: {  }
+formId: comment_comment_form
+captchaType: riddler/Riddler
+label: comment_comment_form

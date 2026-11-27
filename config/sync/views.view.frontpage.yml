@@ -374,6 +374,7 @@ display:
     position: 1
     display_options:
       enabled: true
+      title: 'Crow Crush Series by Jalin Malin'
       pager:
         type: full
         options:
@@ -442,6 +443,7 @@ display:
           exposed: false
           granularity: second
       defaults:
+        title: false
         pager: false
         sorts: false
       display_extenders: {  }
